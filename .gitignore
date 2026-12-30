@@ -1,0 +1,18 @@
+# Python sanal ortamı ve önbellek dosyaları
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# İşletim sistemi ve IDE dosyaları
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Geçici yardımcı özetler (teslim dosyaları takip edilir!)
+experiment_summary.json
+system_test_results.json

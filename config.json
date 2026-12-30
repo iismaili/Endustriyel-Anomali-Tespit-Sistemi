@@ -1,0 +1,29 @@
+{
+  "best_model_name": "Model A",
+  "loss_function": "MSE",
+  "selection_criterion": "Doğrulama kümesindeki en düşük ortak yeniden oluşturma hatası (Val_MSE)",
+  "common_error_metric": "mean_squared_error_per_sample",
+  "val_mean_reconstruction_error": 0.057992,
+  "val_mae": 0.12584,
+  "threshold_percentile": 95,
+  "threshold": 0.108942,
+  "huber_delta_experiment": 1.0,
+  "feature_columns": [
+    "Temperature",
+    "Vibration",
+    "Pressure",
+    "Motor_RPM",
+    "Current",
+    "Working_Hours"
+  ],
+  "model_path": "anomaly_model.keras",
+  "scaler_path": "scaler.pkl",
+  "epochs": 20,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "random_seed": 42,
+  "iterations_per_model": 660,
+  "total_iterations_all_models": 1980,
+  "total_trainable_parameters": 6217
+}
